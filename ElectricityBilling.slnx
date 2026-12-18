@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ElectricityBilling.Tests/ElectricityBilling.Tests.csproj" Id="a1661237-713a-460a-8b1a-1fa002b76566" />
+  <Project Path="ElectricityBilling/ElectricityBilling.csproj" />
+</Solution>
